@@ -1,0 +1,57 @@
+### 1. Cadastrar Cliente (POST)
+POST http://localhost:8081/clientes
+Content-Type: application/json
+
+{
+    "nome": "Gisele5234483",
+    "clienteDesde": "2026-11-29"
+}
+
+### 2. Listar Todos os Clientes (GET)
+GET http://localhost:8081/clientes
+
+### 3. Buscar Cliente por ID (GET)
+GET http://localhost:8081/clientes/1
+
+### 4. Cadastrar Produto (POST)
+POST http://localhost:8081/produtos
+Content-Type: application/json
+
+{
+    "nome": "Baozi de Carne Suina",
+    "preco": 15.50,
+    "estoque": true
+}
+
+### 5. Listar Todos os Produtos (GET)
+GET http://localhost:8081/produtos
+
+### 6. Buscar Produto por ID (GET)
+GET http://localhost:8081/produtos/1
+
+### 7. Cadastrar Pedido (POST)
+POST http://localhost:8081/pedidos
+Content-Type: application/json
+
+{
+    "clienteId": 1,
+    "produtoId": 1,
+    "quantidade": 3
+}
+
+### 8. Listar Todos os Pedidos (GET)
+GET http://localhost:8081/pedidos
+
+### 9. Buscar Pedido por ID (GET)
+GET http://localhost:8081/pedidos/1
+
+### 10. Excluir Pedido por ID (DELETE)
+DELETE http://localhost:8081/pedidos/1
+
+### 11. Excluir Produto por ID (DELETE)
+DELETE http://localhost:8081/produtos/1
+
+### 12. Excluir Cliente por ID (DELETE)
+DELETE http://localhost:8081/clientes/1
+
+
